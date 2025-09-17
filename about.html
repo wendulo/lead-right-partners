@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lead Right Partners</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <style>
+    body { font-family: "Segoe UI", Roboto, sans-serif; }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url("assets/slider1.jpg") no-repeat center center/cover;
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .card-custom {
+      border: none;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+    .card-custom:hover { transform: translateY(-10px); }
+    .icon-circle {
+      width: 60px; height: 60px;
+      background: #0d6efd;
+      display: flex; align-items: center; justify-content: center;
+      border-radius: 50%;
+      color: white;
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
+    section.about-section {
+      position: relative;
+      z-index: 1;
+    }
+    section.about-section::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: linear-gradient(135deg, rgba(13,110,253,0.05), rgba(13,202,240,0.05));
+      z-index: -1;
+    }
+    footer { font-size: 14px; }
+
+    .navbar-brand img {
+      width: 80px; 
+    }
+
+    @media (max-width: 576px) {
+      .navbar-brand img {
+        width: 50px;  
+        margin-right: 8px;
+      }
+      .navbar-brand {
+        font-size: 16px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+      <img src="assets/logo.png" alt="Logo" style="width:80px; height:auto; margin-right:12px;">
+      Lead Right Partners
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navmenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero mt-5">
+  <div data-aos="fade-up">
+    <h1 class="display-5 fw-bold">Who We Are</h1>
+    <p class="lead mt-3">The leading, most influential organization, empowering communities to solve challenges with local solutions.</p>
+  </div>
+</header>
+
+<section class="py-5 about-section">
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-md-4 d-flex" data-aos="fade-up">
+        <div class="card-custom text-center bg-white h-100 w-100">
+          <div class="icon-circle"><i class="fa-solid fa-bullseye"></i></div>
+          <h4>Mission</h4>
+          <p>Deliver high-quality solutions, exceed expectations, and build long-term relationships based on trust and integrity.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 d-flex" data-aos="fade-up" data-aos-delay="150">
+        <div class="card-custom text-center bg-white h-100 w-100">
+          <div class="icon-circle"><i class="fa-solid fa-eye"></i></div>
+          <h4>Vision</h4>
+          <p>To be the leading, most influential organization, empowering communities to solve challenges with local solutions.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 d-flex" data-aos="fade-up" data-aos-delay="300">
+        <div class="card-custom text-center bg-white h-100 w-100">
+          <div class="icon-circle"><i class="fa-solid fa-handshake"></i></div>
+          <h4>Core Values</h4>
+          <ul class="list-unstyled">
+            <li>Innovation</li>
+            <li>Adaptability</li>
+            <li>Integrity</li>
+            <li>Accountability</li>
+            <li>Sustainability</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-dark text-white py-4">
+  <div class="container text-center">
+    <p class="mb-1">&copy; 2025 Lead Right Partners. All rights reserved.</p>
+    <small>Mission: Deliver high-quality solutions, exceed expectations, and build long-term relationships based on trust and integrity.</small>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 800, once: true });
+</script>
+</body>
+</html>
