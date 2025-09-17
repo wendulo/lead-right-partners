@@ -39,11 +39,23 @@
     }
     .team-section .card-img-top {
       width: 100%;         
-      height: 380px;        /* fixed height for all images */
-      object-fit: cover;    /* crops the image to fill the area nicely */
-      object-position: center; /* centers the image */
+      height: 380px;       
+      object-fit: cover;   
+      object-position: center; 
+    }
+    .navbar-brand img {
+      width: 80px; 
     }
 
+    @media (max-width: 576px) {
+      .navbar-brand img {
+        width: 50px; 
+        margin-right: 8px;
+      }
+      .navbar-brand {
+        font-size: 16px; 
+      }
+    }
   </style>
 </head>
 <body>
