@@ -38,26 +38,12 @@
       z-index: -1;
     }
     .team-section .card-img-top {
-      width: 100%;          
-      height: 380px;        
-      object-fit: cover;    
-      object-position: center; 
+      width: 100%;         
+      height: 380px;        /* fixed height for all images */
+      object-fit: cover;    /* crops the image to fill the area nicely */
+      object-position: center; /* centers the image */
     }
 
-    .navbar-brand img {
-      width: 80px; 
-    }
-
-    @media (max-width: 576px) {
-      .navbar-brand img {
-        width: 50px; 
-        margin-right: 8px;
-      }
-      .navbar-brand {
-        font-size: 16px; 
-      }
-    }
-  
   </style>
 </head>
 <body>
@@ -94,17 +80,20 @@
   <div class="container">
     <div class="row g-4">
 
+      <div class="row g-4">
+      <!-- Card 1 -->
       <div class="col-md-4" data-aos="fade-up">
         <div class="card h-100 shadow-sm">
           <img src="assets/team-patricia.png" class="card-img-top" alt="Patricia">
           <div class="card-body">
             <h5 class="card-title">Patricia Ziwa</h5>
-            <p class="text-muted">Business Administration & Program Management</p>
+            <p class="text-muted">Business Administration expert and certified Program Management Specialist</p>
             <p class="card-text">25+ years' experience in international development, operations and program management.</p>
           </div>
         </div>
       </div>
 
+      <!-- Card 2 -->
       <div class="col-md-4" data-aos="fade-up" data-aos-delay="80">
         <div class="card h-100 shadow-sm">
           <img src="assets/team-cynthia.png" class="card-img-top" alt="Cynthia">
@@ -116,6 +105,7 @@
         </div>
       </div>
 
+      <!-- Card 3 -->
       <div class="col-md-4" data-aos="fade-up" data-aos-delay="160">
         <div class="card h-100 shadow-sm">
           <img src="assets/team-lily.png" class="card-img-top" alt="Lily">
@@ -126,12 +116,74 @@
           </div>
         </div>
       </div>
+
+      <div class="text-center mt-4">
+        <a class="btn btn-outline-primary" href="#">See all team members</a>
+      </div>
+
+      <div class="row g-4">
+      <!-- Card 4 -->
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="card h-100 shadow-sm">
+          <img src="assets/team-david.png" class="card-img-top" alt="David">
+          <div class="card-body">
+            <h5 class="card-title">David Kayuni</h5>
+            <p class="text-muted">#</p>
+            <p class="card-text"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="80">
+        <div class="card h-100 shadow-sm">
+          <img src="assets/team-kondwani.png" class="card-img-top" alt="Kondwani">
+          <div class="card-body">
+            <h5 class="card-title">Kondwani Thera</h5>
+            <p class="text-muted">Financial Analyst, Risk Mitigation Specialist & External Auditor</p>
+            <p class="card-text">19 years of experience in finance, compliance, and audit, particularly in donor-funded environments.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="160">
+        <div class="card h-100 shadow-sm">
+          <img src="assets/team-amber.png" class="card-img-top" alt="Amber">
+          <div class="card-body">
+            <h5 class="card-title">Lily Banda</h5>
+            <p class="text-muted">#</p>
+            <p class="card-text"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4">
+      <!-- Card 7 -->
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="card h-100 shadow-sm">
+          <img src="assets/team-francis.png" class="card-img-top" alt="Francis">
+          <div class="card-body">
+            <h5 class="card-title">Francis Mwapasa</h5>
+            <p class="text-muted">#</p>
+            <p class="card-text"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="80">
+        <div class="card h-100 shadow-sm">
+          <img src="assets/team-madalitso.png" class="card-img-top" alt="Madalitso">
+          <div class="card-body">
+            <h5 class="card-title">Madalitso Maganga</h5>
+            <p class="text-muted">#</p>
+            <p class="card-text"></p>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
-
-  <div class="text-center mt-4">
-      <a class="btn btn-outline-primary" href="members.html">See all Members</a>
-    </div>
 </section>
 
 <footer class="bg-dark text-white py-4 mt-5">
