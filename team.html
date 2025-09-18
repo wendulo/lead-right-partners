@@ -46,7 +46,6 @@
     .navbar-brand img {
       width: 80px; 
     }
-
     @media (max-width: 576px) {
       .navbar-brand img {
         width: 50px; 
@@ -91,8 +90,6 @@
 <section class="py-5 team-section">
   <div class="container">
     <div class="row g-4">
-
-      <div class="row g-4">
       <!-- Card 1 -->
       <div class="col-md-4" data-aos="fade-up">
         <div class="card h-100 shadow-sm">
@@ -104,7 +101,6 @@
           </div>
         </div>
       </div>
-
       <!-- Card 2 -->
       <div class="col-md-4" data-aos="fade-up" data-aos-delay="80">
         <div class="card h-100 shadow-sm">
@@ -116,7 +112,6 @@
           </div>
         </div>
       </div>
-
       <!-- Card 3 -->
       <div class="col-md-4" data-aos="fade-up" data-aos-delay="160">
         <div class="card h-100 shadow-sm">
@@ -128,12 +123,15 @@
           </div>
         </div>
       </div>
+    </div>
 
-      <div class="text-center mt-4">
-        <a class="btn btn-outline-primary" href="#">See all team members</a>
-      </div>
+    <!-- Button -->
+    <div class="text-center mt-4">
+      <button class="btn btn-outline-primary" id="showMoreBtn">See all team members</button>
+    </div>
 
-      <div class="row g-4">
+    <!-- Hidden Members -->
+    <div class="row g-4 mt-4 d-none" id="moreMembers">
       <!-- Card 4 -->
       <div class="col-md-4" data-aos="fade-up">
         <div class="card h-100 shadow-sm">
@@ -141,11 +139,9 @@
           <div class="card-body">
             <h5 class="card-title">David Kayuni</h5>
             <p class="text-muted">#</p>
-            <p class="card-text"></p>
           </div>
         </div>
       </div>
-
       <!-- Card 5 -->
       <div class="col-md-4" data-aos="fade-up" data-aos-delay="80">
         <div class="card h-100 shadow-sm">
@@ -157,20 +153,16 @@
           </div>
         </div>
       </div>
-
       <!-- Card 6 -->
       <div class="col-md-4" data-aos="fade-up" data-aos-delay="160">
         <div class="card h-100 shadow-sm">
           <img src="assets/team-amber.png" class="card-img-top" alt="Amber">
           <div class="card-body">
-            <h5 class="card-title">Lily Banda</h5>
+            <h5 class="card-title">Amber Mwale</h5>
             <p class="text-muted">#</p>
-            <p class="card-text"></p>
           </div>
         </div>
       </div>
-
-      <div class="row g-4">
       <!-- Card 7 -->
       <div class="col-md-4" data-aos="fade-up">
         <div class="card h-100 shadow-sm">
@@ -178,11 +170,9 @@
           <div class="card-body">
             <h5 class="card-title">Francis Mwapasa</h5>
             <p class="text-muted">#</p>
-            <p class="card-text"></p>
           </div>
         </div>
       </div>
-
       <!-- Card 8 -->
       <div class="col-md-4" data-aos="fade-up" data-aos-delay="80">
         <div class="card h-100 shadow-sm">
@@ -190,7 +180,6 @@
           <div class="card-body">
             <h5 class="card-title">Madalitso Maganga</h5>
             <p class="text-muted">#</p>
-            <p class="card-text"></p>
           </div>
         </div>
       </div>
@@ -209,6 +198,17 @@
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 <script>
   AOS.init({ duration: 800, once: true });
+
+  document.getElementById("showMoreBtn").addEventListener("click", function() {
+    const moreMembers = document.getElementById("moreMembers");
+    if (moreMembers.classList.contains("d-none")) {
+      moreMembers.classList.remove("d-none");
+      this.textContent = "Show less";
+    } else {
+      moreMembers.classList.add("d-none");
+      this.textContent = "See all team members";
+    }
+  });
 </script>
 <script src="js/main.js"></script>
 </body>
